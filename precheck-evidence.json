@@ -1,0 +1,14 @@
+{
+  "number": 46,
+  "name": "Jitsi Meet",
+  "dual_arch": true,
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "evidence": "http_screenshot",
+  "screenshot_path": "precheck-screenshots/jitsi-meet/x86_64/run.png",
+  "precheck_status": "http_ok",
+  "runtime_note": "x86_64 Jitsi web container started with minimal guest configuration; / returned HTTP 200 and config.js HTTP 200; screenshot captured",
+  "submission_status": "not_submitted"
+}
