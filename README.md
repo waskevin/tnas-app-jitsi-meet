@@ -1,6 +1,5 @@
 # Jitsi Meet for TerraMaster TOS
 
-
 ## 应用信息
 
 - 上游项目：https://jitsi.org/Projects/JitsiMeet
@@ -14,8 +13,6 @@ docker run -d --name jitsi-meet --restart unless-stopped -e TZ=Asia/Shanghai jit
 ```
 
 请按上游文档配置持久化目录和端口；仓库不包含密码、令牌或私钥。
-
-## 状态
 
 ## 应用简介
 
